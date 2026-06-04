@@ -26,15 +26,14 @@ class PetInfo:
         animal_type = input("Your Pet's animal type: ")
         age = input("Your Pet's age: ")
 
-        Pet.set_name(name)
-        Pet.set_animal_type(animal_type)
-        Pet.set_age(age)
+        self.pet = Pet(name, animal_type, age)
 
     def show(self):
        print("Pet's info")
-       print("\nYour Pet's Name:", Pet.get_name, "\nYour Pet's animal Type:", Pet.get_animal_type, "\nYour Pet's age:", Pet.get_age )
+       print("\nYour Pet's Name:", self.pet.get_name(), "\nYour Pet's animal Type:", self.pet.get_animal_type(), "\nYour Pet's age:", pet.get_age())
 
-pet = Pet(Pet.get_name, Pet.get_animal_type, Pet.get_age)
+
 info = PetInfo()
+info.input_info()
 info.show()
 
