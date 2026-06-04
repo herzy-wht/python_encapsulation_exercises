@@ -9,7 +9,8 @@ class Fan:
             self.__color = color
 
     def show(self):
-        print(self.__speed, self.__on, self.__radius, self.__color)
+        print("Speed: ", self.__speed, "\nOn: ", self.__on, "\nRadius: ",
+              self.__radius, "\ncolor", self.__color)
 
     def get_speed(self):
         return self.__speed
@@ -30,14 +31,17 @@ class Fan:
             self.__radius = radius
 
 fan = Fan()
+print("Default")
 fan.show()
 
+print("\n1st Object")
 fan.set_speed(Fan.fast)
 fan.set_on(True)
 fan.set_color("yellow")
 fan.set_radius(10)
 fan.show()
 
+print("\n2nd Object")
 fan.set_speed(Fan.medium)
 fan.set_on(False)
 fan.set_color("blue")
