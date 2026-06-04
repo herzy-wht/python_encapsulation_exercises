@@ -3,9 +3,11 @@ class Fan:
     medium = 2
     fast = 3
     def __init__(self):
-        self.__speed = int(speed)
+        self.__speed = slow
         self.__on = False
-        self.__radius = float(radius)
-        self.__color = color
+        self.__radius = 5
+        self.__color = blue
+
+    def
 
 
