@@ -1,11 +1,8 @@
-from turtle import color
-
-
 class Fan:
+    slow = 1
+    medium = 2
+    fast = 3
     def __init__(self):
-        self._slow = 1
-        self._medium = 2
-        self._fast = 3
         self.__speed = int(speed)
         self.__on = False
         self.__radius = float(radius)
