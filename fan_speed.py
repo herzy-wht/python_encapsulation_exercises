@@ -8,6 +8,15 @@ class Fan:
             self.__radius = radius
             self.__color = color
 
+    def get_speed(self):
+        return self.__speed
+    def get_on(self):
+        return self.__on
+    def get_radius(self):
+        return self.__radius
+    def get_color(self):
+        return self.__color
+
     def set_speed(self, speed):
             self.__speed = speed
 
@@ -20,17 +29,15 @@ class Fan:
     def set_radius(self, radius):
             self.__radius = radius
 
-fan = Fan()
-
 class TestFan(Fan):
     def __init__(self):
         Fan.__init__(self)
 
     def first_object(self):
-        Fan.set_speed(self.slow)
+        Fan.set_speed(self.fast)
         Fan.set_on(True)
-        Fan.set_color("red")
-        Fan.set_radius(5)
+        Fan.set_color("yellow")
+        Fan.set_radius(10)
 
         print("first object")
         print("Speed: ", self.__speed)
@@ -39,9 +46,9 @@ class TestFan(Fan):
         print("Radius: ", self.__radius)
 
     def second_object(self):
-        Fan.set_speed(self.slow)
-        Fan.set_on(True)
-        Fan.set_color("red")
+        Fan.set_speed(self.meduim)
+        Fan.set_on(False)
+        Fan.set_color("blue")
         Fan.set_radius(5)
 
         print("second object")
