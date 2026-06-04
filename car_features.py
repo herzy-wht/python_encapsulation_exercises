@@ -13,17 +13,19 @@ class Car:
     def brake(self):
         self.__speed -= 5
 
-class Driver(Car):
-    def __init__(self, year_model, make, speed=0, call):
-        self._call = call
-        Car.__init__(self, year_model, make, speed)
+class DriveTest:
+    car = Car(2026, "Tesla Model 3")
+    def run(self):
+        print("Drive Test")
+        print("Accelerating: ")
+        for i in range (5):
+            DriveTest.car.accelerate()
+            print("Current Speed: ", DriveTest.car.get_speed())
 
-    def driver_call(self):
-        print("Driver called")
-        self.call = input("Accelerate or   ")
-        if
+        print("Braking: ")
+        for i in range (5):
+            DriveTest.car.brake()
+            print("Current Speed: ", DriveTest.car.get_speed())
 
-    def current_speed(self):
-
-
-
+test = DriveTest()
+test.run()
