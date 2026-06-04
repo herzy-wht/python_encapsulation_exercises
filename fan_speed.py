@@ -2,22 +2,22 @@ class Fan:
     slow = 1
     medium = 2
     fast = 3
-    def __init__(self, speed, on, radius, color):
+    def __init__(self, speed = slow, on = False, radius = 5, color = "blue"):
             self.__speed = speed
             self.__on = on
             self.__radius = radius
             self.__color = color
 
-    def get_speed(self):
-            return self.__speed
+    def set_speed(self, speed):
+            self.__speed = speed
 
-    def get_on(self):
-            return self.__on
+    def set_on(self, on):
+            self.__on = on
 
-    def get_color(self):
-            return self.__color
+    def set_color(self, color):
+            self.__color = color
 
-    def get_radius(self):
-            return self.__radius
+    def set_radius(self, radius):
+            self.__radius = radius
 
-fan = Fan(Fan.slow, True, 5, "blue")
+fan = Fan()
